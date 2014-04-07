@@ -8,16 +8,16 @@
 heroku keys:add my-project-key.key
 ```
 
+* clone the app:
+```
+heroku git:clone -a myapp
+```
+
 *  if you need  execute grunt task in heroku use:
 [heroku grunt build pack](https://github.com/mbuchetics/heroku-buildpack-nodejs-grunt)
 
 ```
 heroku config:add BUILDPACK_URL=https://github.com/mbuchetics/heroku-buildpack-nodejs-grunt.git
-```
-
-* clone the app:
-```
-heroku git:clone -a myapp
 ```
 
 * set environment:
