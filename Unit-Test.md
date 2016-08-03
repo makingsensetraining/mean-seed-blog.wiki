@@ -65,6 +65,6 @@ Example:
           });
         });
 
-In the above example we see that with the findByIdStub we are replacing the ```findOne``` method of the blogModel (that is not more than an associated ```mongoose`` schema/mapping)
+In the above example we see that with the findByIdStub we are replacing the ```findOne``` method of the blogModel (that is not more than an associated ```mongoose``` schema/mapping)
 In fact, we need to decouple the model layer, to test the service one, that's why we replace the model method.
 After that inside the blogService.show() method we check the response, that have to be the same as the expected (a fixed id).
